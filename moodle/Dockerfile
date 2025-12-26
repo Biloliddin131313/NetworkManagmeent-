@@ -1,0 +1,3 @@
+FROM moodle
+
+EXPOSE 80
